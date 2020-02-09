@@ -2,3 +2,4 @@
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox
 - https://getflywheel.com/layout/flexbox-create-modern-card-design-layout
 - https://webdevtrick.com/responsive-css-flexbox
+- https://dev.to/vguleaev/create-classic-card-layout-with-flexbox-css-32fc
